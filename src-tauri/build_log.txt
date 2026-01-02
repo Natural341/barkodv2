@@ -1,0 +1,59 @@
+﻿cargo :    Compiling 
+nexus-inventory v1.0.
+0 (C:\Users\okan\OneD
+rive - Eskisehir Tekn
+ik Universitesi\Masa├
+╝st├╝\destop_app\bark
+od\src-tauri)
+At line:1 char:1
++ cargo check 2>&1 | 
+Out-File -FilePath bu
+ild_log.txt -Encoding
+ utf8
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (   Comp   
+ iling ne...rkod\    
+src-tauri):Strin    g
+) [], RemoteExc    ep
+tion
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+warning: unused impor
+t: `Connection`
+ --> src\commands.rs:
+2:16
+  |
+2 | use rusqlite::{Co
+nnection, params}; //
+ Added params
+  |                ^^
+^^^^^^^^
+  |
+  = note: `#[warn(unu
+sed_imports)]` on by 
+default
+
+warning: unused impor
+t: `std::sync::Mutex`
+ --> src\commands.rs:
+3:5
+  |
+3 | use std::sync::Mu
+tex;
+  |     ^^^^^^^^^^^^^
+^^^
+
+warning: `nexus-inven
+tory` (lib) generated
+ 2 warnings (run `car
+go fix --lib -p nexus
+-inventory` to apply 
+2 suggestions)
+    Finished `dev` pr
+ofile [unoptimized + 
+debuginfo] target(s) 
+in 2.21s
